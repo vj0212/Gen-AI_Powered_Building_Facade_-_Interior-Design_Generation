@@ -35,4 +35,4 @@ The embedded example pair is a record of an earlier experiment with a grayscale 
 
 SSIM and PSNR compare the generated facade with one paired target. A plausible alternate design can score poorly. The notebook uses the test folders for validation, so these comparisons are exploratory. For room edits, inspect preservation of geometry separately from style. A generated image cannot establish structural feasibility.
 
-[Notebook checks](check_notebooks.py) run offline with `python check_notebooks.py` from a full checkout. They inspect the three stored notebooks without importing models, executing cells or using a GPU.
+[Notebook checks](check_notebooks.py) run offline with `python check_notebooks.py` from a full checkout. They inspect the three stored notebooks without importing models, executing cells or using a GPU. [GitHub Actions](.github/workflows/notebooks.yml) runs these checks on pushes to main and on pull requests. Keep any private input images outside the repository.
